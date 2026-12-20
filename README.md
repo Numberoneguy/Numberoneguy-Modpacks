@@ -26,8 +26,10 @@
 Thats all of them and if you wanna see more mods being in-development, in research, or about to be removed (or has) then check the Google document below the header of **Numberoneguy's Modpack** I made for you guys to view.
 <h1>Screenshots</h1>
 <p align="center">
-  <img src="assets/screenshot.png" alt="security craft camera in superflat world" width="48%">
-  <img src="assets/screenshot0.png" alt="mods list with scissors fixed so no more overlapping yay" width="48%">
+  <img src="assets/screenshot.png" alt="security craft camera in superflat world" width="43%">
+  <img src="assets/screenshot0.png" alt="mods list with scissors fixed so no more overlapping yay" width="43%">
+  <img src="assets/screenshot1.png" alt="main menu" width="43%">
   <br>
-  <img src="assets/screenshot1.png" alt="main menu" width="48%">
+  <img src="assets/screenshot2.png" alt="cute grove sprites" width="49%">
+  <img src="assets/screenshot3.png" alt="villagerrr" width="49%">
 </p>
